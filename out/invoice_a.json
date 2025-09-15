@@ -1,0 +1,117 @@
+{
+  "profile": "invoice_v1",
+  "fetched_at": "2025-09-15T19:15:23.662992+00:00",
+  "source_files": [
+    "python-dev-test-files/invoice_page-0001.jpg",
+    "python-dev-test-files/invoice_page-0002.jpg"
+  ],
+  "invoice_number": null,
+  "issue_date": "2025-04-29T22:00:00+00:00",
+  "due_date": null,
+  "supplier_name": "Marilab S.r.l.",
+  "line_items": [
+    {
+      "description": "*PRE V03 - PREV03 UNISALUTE 15 ESAMI",
+      "qty": 1.0,
+      "unit_price": null,
+      "total": 43.82
+    },
+    {
+      "description": "EURINT - US13298 URINE:ESAME CHIMICO,FISICO E MICROSCOPIC",
+      "qty": 1.0,
+      "unit_price": null,
+      "total": null
+    },
+    {
+      "description": "EMOINT - EMOCROMOCITOMETRICO INT",
+      "qty": 1.0,
+      "unit_price": null,
+      "total": null
+    },
+    {
+      "description": "VESINT - VELOCITA' DI SEDIMENTAZIONE DELLE EMAZIE VES)",
+      "qty": 1.0,
+      "unit_price": null,
+      "total": null
+    },
+    {
+      "description": "PTTINT - PTTINT",
+      "qty": 1.0,
+      "unit_price": null,
+      "total": null
+    },
+    {
+      "description": "TPRINT - TEMPO DI PROTROMBINA INT",
+      "qty": 1.0,
+      "unit_price": null,
+      "total": null
+    },
+    {
+      "description": "GPTINT - US12762 ALANINA AMINOTRANSFERASI (ALT)(S)",
+      "qty": 1.0,
+      "unit_price": null,
+      "total": null
+    },
+    {
+      "description": "PSAINT - US12872 ANTIGENE PROSTATICO SPECIFICO PSA)",
+      "qty": 1.0,
+      "unit_price": null,
+      "total": 12.91
+    },
+    {
+      "description": "CREINT - US12939 - CREATININA (S/U/DU/LA)",
+      "qty": 1.0,
+      "unit_price": null,
+      "total": null
+    },
+    {
+      "description": "RSOLINT - US13028 FECERICERCA DEL SANGUE OCCULTO",
+      "qty": 1.0,
+      "unit_price": null,
+      "total": null
+    },
+    {
+      "description": "AZOINT - US13295 - UREA(S/P/U/DU)",
+      "qty": 1.0,
+      "unit_price": null,
+      "total": null
+    },
+    {
+      "description": "GGTINT - US13062 GAMMA GLUTAMMIL-TRANSPEPTIDASI SOENZIMI",
+      "qty": 1.0,
+      "unit_price": null,
+      "total": null
+    },
+    {
+      "description": "GLHNT - 13068 GLICEMIA",
+      "qty": 1.0,
+      "unit_price": null,
+      "total": null
+    },
+    {
+      "description": "GOTINT - US12886 ASPARTATO AMINOTRANSFERASI(GOT) S)",
+      "qty": 1.0,
+      "unit_price": null,
+      "total": null
+    },
+    {
+      "description": "HDLINT - COLESTEROLO HDL INT",
+      "qty": 1.0,
+      "unit_price": null,
+      "total": null
+    },
+    {
+      "description": "successive - n. e modifiche",
+      "qty": 1.0,
+      "unit_price": null,
+      "total": null
+    }
+  ],
+  "currency": "EUR",
+  "invoice_total": 56.73,
+  "warnings": [
+    "AnalyzeExpense denied; used AnalyzeDocument(TABLES) parser"
+  ],
+  "quality_score": 0.8859,
+  "quality_formula": "quality = 0.5*avg_conf + 0.3*completeness + 0.2*reconciliation"
+}

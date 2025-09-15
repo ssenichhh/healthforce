@@ -1,0 +1,71 @@
+{
+  "profile": "rx_it_v1",
+  "fetched_at": "2025-09-15T19:16:08.855461+00:00",
+  "source_file": "python-dev-test-files/medical_prescription.pdf",
+  "language": "it",
+  "prescription_date": "2025-03-26T23:00:00+00:00",
+  "prescriber_name": "SANTARELLI MARIA TERESA",
+  "prescriber_id": "SNTMTR60R54H501K",
+  "medications": [
+    {
+      "drug_name": "90,41.5 (90.41.5_0) TIREOGLOBULINA (TG)",
+      "dosage_text": null,
+      "frequency_text": null,
+      "duration_days": null,
+      "quantity": 1
+    },
+    {
+      "drug_name": "90.44.6 (90.44.6_0) VITAMINA D (25 OH)",
+      "dosage_text": null,
+      "frequency_text": null,
+      "duration_days": null,
+      "quantity": 1
+    },
+    {
+      "drug_name": "90,35.5 (90.35.5_0) PARATORMONE (PTH) [S]",
+      "dosage_text": null,
+      "frequency_text": null,
+      "duration_days": null,
+      "quantity": 1
+    },
+    {
+      "drug_name": "90.43.3 (90.43.3_0) TRIODOTIRONINA LIBERA (FT3)",
+      "dosage_text": null,
+      "frequency_text": null,
+      "duration_days": null,
+      "quantity": 1
+    },
+    {
+      "drug_name": "90,42.3 (90.42.3_0) TIROXINA LIBERA (FT4)",
+      "dosage_text": null,
+      "frequency_text": null,
+      "duration_days": null,
+      "quantity": 1
+    },
+    {
+      "drug_name": "90.42.1 (90.42.1_0) TIREOTROPINA (TSH)",
+      "dosage_text": null,
+      "frequency_text": null,
+      "duration_days": null,
+      "quantity": 1
+    },
+    {
+      "drug_name": "90.11.7 (90.11.7_0) CALCIO IONIZZATO determinazione diretta",
+      "dosage_text": null,
+      "frequency_text": null,
+      "duration_days": null,
+      "quantity": 1
+    },
+    {
+      "drug_name": "90.13.C (90.13.C_0) COLESTEROLO LDL DETERMINAZIONE DIRETTA",
+      "dosage_text": null,
+      "frequency_text": null,
+      "duration_days": null,
+      "quantity": 1
+    }
+  ],
+  "notes": null,
+  "warnings": [],
+  "quality_score": 0.9365,
+  "quality_formula": "quality = 0.5*avg_conf + 0.3*completeness + 0.2*reconciliation"
+}
